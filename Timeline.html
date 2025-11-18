@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ไทม์ไลน์ทฤษฎีเศรษฐศาสตร์การเมือง</title>
+    <!-- โหลด Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- โหลดฟอนต์ Sarabun และ Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Sarabun', 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .gradient-header {
+            background: linear-gradient(90deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+        /* ซ่อน scrollbar สำหรับ container (ถ้าต้องการ) */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <div class="container mx-auto max-w-5xl p-4 md:p-8">
+        
+        <!-- ส่วนหัวเรื่อง -->
+        <header class="gradient-header text-white p-8 rounded-xl shadow-lg mb-12">
+            <h1 class="text-3xl md:text-4xl font-bold mb-2">วิวัฒนาการ "เศรษฐศาสตร์การเมือง"</h1>
+            <p class="text-xl md:text-2xl font-light">The Evolution of Political Economy</p>
+        </header>
+
+        <!-- ไทม์ไลน์ -->
+        <div class="flow-root">
+            <ul role="list" class="-mb-8">
+
+                <!-- 1. ยุคโบราณ (Ancient Thought) -->
+                <li class="relative pb-12">
+                    <div class="relative flex items-start space-x-3">
+                        <!-- ไอคอนจุด -->
+                        <div class="relative z-10 flex h-10 w-10 items-center justify-center rounded-full bg-blue-600 ring-8 ring-white">
+                            <!-- Icon: Scroll (Lucide) -->
+                            <svg class="h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H21a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5Z"/><path d="M8 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2"/></svg>
+                        </div>
+                        <!-- เนื้อหา -->
+                        <div class="min-w-0 flex-1 pt-1.5">
+                            <h3 class="text-xl font-bold text-blue-800">ยุคโบราณ (Ancient Thought)</h3>
+                            <time class="text-sm font-medium text-gray-500">c. 400 BC - 1500</time>
+                            <p class="mt-2 text-gray-700">
+                                เพลโต (Plato) และ อริสโตเติล (Aristotle) วางรากฐานแนวคิดเรื่อง "รัฐ" (Polis) ความยุติธรรม และการจัดการทรัพยากรในครัวเรือน (Oeconomicus) โดยมองว่าเศรษฐกิจเป็นส่วนหนึ่งของจริยธรรมและการเมือง
+                            </p>
+                            <p class="mt-2 text-sm font-semibold text-gray-900">นักคิดสำคัญ: Plato, Aristotle</p>
+                        </div>
+                    </div>
+                    <!-- เส้นเชื่อม -->
+                    <span class="absolute left-5 top-10 -ml-px h-full w-0.5 bg-gray-300" aria-hidden="true"></span>
+                </li>
+
+                <!-- 2. ลัทธิพาณิชยนิยม (Mercantilism) -->
+                <li class="relative pb-12">
+                    <div class="relative flex items-start space-x-3">
+                        <div class="relative z-10 flex h-10 w-10 items-center justify-center rounded-full bg-blue-600 ring-8 ring-white">
+                            <!-- Icon: Ship (Lucide) -->
+                            <svg class="h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21c.6.3 1.2.6 1.8.8M21.8 21c-.6.3-1.2.6-1.8.8M2 11.2V21M22 11.2V21M15 4H9L8 7H4.5a1 1 0 0 0 0 2h3.2L9 14l3 9 3-9 1.3-5H19.5a1 1 0 0 0 0-2H16l-1-3Z"/><path d="M12 4v9"/></svg>
+                        </div>
+                        <div class="min-w-0 flex-1 pt-1.5">
+                            <h3 class="text-xl font-bold text-blue-800">ลัทธิพาณิชยนิยม (Mercantilism)</h3>
+                            <time class="text-sm font-medium text-gray-500">c. 1500 - 1770s</time>
+                            <p class="mt-2 text-gray-700">
+                                ยุคที่การเมืองและเศรษฐกิจเป็นเรื่องเดียวกัน รัฐชาติ (Nation-State) ที่เพิ่งเกิดใหม่ แข่งขันกันสะสมความมั่งคั่ง (ทองคำ/แร่เงิน) ผ่านการกีดกันทางการค้า (Protectionism) และการล่าอาณานิคม <br>
+                                **แนวคิดหลัก: ความมั่งคั่ง = อำนาจรัฐ (Wealth is Power)**
+                            </p>
+                            <p class="mt-2 text-sm font-semibold text-gray-900">นักคิดสำคัญ: Thomas Mun, Jean-Baptiste Colbert</p>
+                        </div>
+                    </div>
+                    <span class="absolute left-5 top-10 -ml-px h-full w-0.5 bg-gray-300" aria-hidden="true"></span>
+                </li>
+
+                <!-- 3. ยุคคลาสสิก (Classical Political Economy) -->
+                <li class="relative pb-12">
+                    <div class="relative flex items-start space-x-3">
+                        <div class="relative z-10 flex h-10 w-10 items-center justify-center rounded-full bg-blue-600 ring-8 ring-white">
+                            <!-- Icon: Lightbulb (Lucide) -->
+                            <svg class="h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1.3.5 2.6 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+                        </div>
+                        <div class="min-w-0 flex-1 pt-1.5">
+                            <h3 class="text-xl font-bold text-blue-800">ยุคคลาสสิก (Classical Political Economy)</h3>
+                            <time class="text-sm font-medium text-gray-500">c. 1770s - 1860s</time>
+                            <p class="mt-2 text-gray-700">
+                                การปฏิวัติแนวคิด! Adam Smith เสนอ "มือที่มองไม่เห็น" (Invisible Hand) และวิจารณ์ Mercantilism ว่าการค้าเสรีเป็นประโยชน์ต่อทุกฝ่าย (Win-Win) David Ricardo พัฒนาทฤษฎีการค้า (Comparative Advantage)
+                                
+                            </p>
+                            <p class="mt-2 text-sm font-semibold text-gray-900">นักคิดสำคัญ: Adam Smith, David Ricardo, John Stuart Mill</p>
+                        </div>
+                    </div>
+                    <span class="absolute left-5 top-10 -ml-px h-full w-0.5 bg-gray-300" aria-hidden="true"></span>
+                </li>
+
+                <!-- 4. มาร์กซิสต์วิพากษ์ (Marxist Critique) -->
+                <li class="relative pb-12">
+                    <div class="relative flex items-start space-x-3">
+                        <div class="relative z-10 flex h-10 w-10 items-center justify-center rounded-full bg-blue-600 ring-8 ring-white">
+                            <!-- Icon: Users (Lucide) -->
+                            <svg class="h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <div class="min-w-0 flex-1 pt-1.5">
+                            <h3 class="text-xl font-bold text-blue-800">มาร์กซิสต์วิพากษ์ (Marxist Critique)</h3>
+                            <time class="text-sm font-medium text-gray-500">c. 1860s - 1900s</time>
+                            <p class="mt-2 text-gray-700">
+                                Karl Marx วิพากษ์ระบบทุนนิยม (Capitalism) อย่างถึงราก โดยชี้ว่าเศรษฐกิจคือ "โครงสร้างส่วนล่าง" (Base) ที่กำหนดการเมืองและสถาบัน (Superstructure) และประวัติศาสตร์ขับเคลื่อนด้วย "การต่อสู้ทางชนชั้น" (Class Struggle)
+                                
+                            </p>
+                            <p class="mt-2 text-sm font-semibold text-gray-900">นักคิดสำคัญ: Karl Marx, Friedrich Engels</p>
+                        </div>
+                    </div>
+                    <span class="absolute left-5 top-10 -ml-px h-full w-0.5 bg-gray-300" aria-hidden="true"></span>
+                </li>
+
+                <!-- 5. การแยกตัว (The Neoclassical Separation) -->
+                <li class="relative pb-12">
+                    <div class="relative flex items-start space-x-3">
+                        <div class="relative z-10 flex h-10 w-10 items-center justify-center rounded-full bg-blue-600 ring-8 ring-white">
+                            <!-- Icon: Scissors (Lucide) -->
+                            <svg class="h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M8.12 15.88 12 12"/><path d="M20 20 8.12 8.12"/></svg>
+                        </div>
+                        <div class="min-w-0 flex-1 pt-1.5">
+                            <h3 class="text-xl font-bold text-blue-800">การแยกตัว (The Neoclassical Separation)</h3>
+                            <time class="text-sm font-medium text-gray-500">c. 1900s - 1930s</time>
+                            <p class="mt-2 text-gray-700">
+                                "เศรษฐศาสตร์การเมือง" แตกออกเป็น 2 สาขา: <br>
+                                1. **"เศรษฐศาสตร์" (Economics):** มุ่งเน้นคณิตศาสตร์, แบบจำลอง, อรรถประโยชน์ส่วนเพิ่ม (Marginal Utility) และมองตลาดเป็นกลไกหลัก <br>
+                                2. **"รัฐศาสตร์" (Political Science):** มุ่งเน้นสถาบันทางการเมือง, อำนาจ, และการเลือกตั้ง
+                            </p>
+                            <p class="mt-2 text-sm font-semibold text-gray-900">นักคิดสำคัญ: Alfred Marshall, Vilfredo Pareto</p>
+                        </div>
+                    </div>
+                    <span class="absolute left-5 top-10 -ml-px h-full w-0.5 bg-gray-300" aria-hidden="true"></span>
+                </li>
+
+                <!-- 6. ยุคเคนส์ (Keynesianism) -->
+                <li class="relative pb-12">
+                    <div class="relative flex items-start space-x-3">
+                        <div class="relative z-10 flex h-10 w-10 items-center justify-center rounded-full bg-blue-600 ring-8 ring-white">
+                            <!-- Icon: Bar Chart (Lucide) -->
+                            <svg class="h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" x2="12" y1="20" y2="10"/><line x1="18" x2="18" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="16"/></svg>
+                        </div>
+                        <div class="min-w-0 flex-1 pt-1.5">
+                            <h3 class="text-xl font-bold text-blue-800">ยุคเคนส์ (Keynesianism)</h3>
+                            <time class="text-sm font-medium text-gray-500">c. 1930s - 1970s</time>
+                            <p class="mt-2 text-gray-700">
+                                หลังวิกฤตเศรษฐกิจตกต่ำครั้งใหญ่ (The Great Depression) John Maynard Keynes เสนอว่าตลาดไม่สามารถฟื้นตัวได้เอง รัฐจึงต้องเข้ามามีบทบาทหลักในการแทรกแซงเศรษฐกิจผ่านนโยบายการคลัง (Fiscal Policy) เพื่อจัดการ "อุปสงค์รวม" (Aggregate Demand)
+                            </p>
+                            <p class="mt-2 text-sm font-semibold text-gray-900">นักคิดสำคัญ: John Maynard Keynes</p>
+                        </div>
+                    </div>
+                    <span class="absolute left-5 top-10 -ml-px h-full w-0.5 bg-gray-300" aria-hidden="true"></span>
+                </li>
+
+                <!-- 7. การหวนคืน (The Re-integration) -->
+                <li class="relative pb-12">
+                    <div class="relative flex items-start space-x-3">
+                        <div class="relative z-10 flex h-10 w-10 items-center justify-center rounded-full bg-blue-600 ring-8 ring-white">
+                            <!-- Icon: Puzzle (Lucide) -->
+                            <svg class="h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.66 18.4a1 1 0 0 1-1.33.63 18.02 18.02 0 0 0-4.9-1.39 1 1 0 0 1-.6-1.55 1 1 0 0 1 1.56-.6 16.03 16.03 0 0 1 5.25 1.54 1 1 0 0 1 .02 1.37Z"/><path d="M4.34 18.4a1 1 0 0 0 1.33.63 18.02 18.02 0 0 1 4.9-1.39 1 1 0 0 0 .6-1.55 1 1 0 0 0-1.56-.6 16.03 16.03 0 0 0-5.25 1.54 1 1 0 0 0-.02 1.37Z"/><path d="M12 11a1 1 0 0 1-1-1 1 1 0 0 1 1-1h1a1 1 0 0 0 1-1 1 1 0 0 0-1-1 3 3 0 0 0-3 3 1 1 0 0 0 1 1h.5a1.5 1.5 0 0 1 1.5 1.5v.5a1 1 0 0 0 1 1 1 1 0 0 0 1-1v-.5a1.5 1.5 0 0 1-1.5-1.5Z"/><path d="m19.66 5.6-1.07.61a1 1 0 0 1-1.33-.63 18.02 18.02 0 0 0-4.9-1.39 1 1 0 0 1-.6-1.55 1 1 0 0 1 1.56-.6 16.03 16.03 0 0 1 5.25 1.54 1 1 0 0 1 .09 1.42Z"/><path d="m4.34 5.6 1.07.61a1 1 0 0 0 1.33-.63 18.02 18.02 0 0 1 4.9-1.39 1 1 0 0 0 .6-1.55 1 1 0 0 0-1.56-.6 16.03 16.03 0 0 0-5.25 1.54 1 1 0 0 0-.09 1.42Z"/></svg>
+                        </div>
+                        <div class="min-w-0 flex-1 pt-1.5">
+                            <h3 class="text-xl font-bold text-blue-800">การหวนคืน (The Re-integration)</h3>
+                            <time class="text-sm font-medium text-gray-500">c. 1970s - 2000s</time>
+                            <p class="mt-2 text-gray-700">
+                                การเมืองและเศรษฐกิจกลับมาหลอมรวมกันอีกครั้งเพื่อตอบคำถามใหม่ๆ
+                            </p>
+                            <ul class="mt-2 list-disc list-inside text-gray-700 space-y-1">
+                                <li><strong>Public Choice:</strong> ใช้เศรษฐศาสตร์อธิบายการเมือง (การเลือกตั้ง, พฤติกรรมนักการเมือง)</li>
+                                <li><strong>New Institutional Economics:</strong> สถาบัน/กฎหมาย (Institutions) คือตัวกำหนดการพัฒนาเศรษฐกิจ</li>
+                                <li><strong>IPE (International Political Economy):</strong> ศึกษาความสัมพันธ์ระหว่างอำนาจรัฐและตลาดโลก (เช่น การค้าระหว่างประเทศ, วิกฤตการเงิน)</li>
+                            </ul>
+                            <p class="mt-2 text-sm font-semibold text-gray-900">นักคิดสำคัญ: James Buchanan, Douglass North, Susan Strange</p>
+                        </div>
+                    </div>
+                    <span class="absolute left-5 top-10 -ml-px h-full w-0.5 bg-gray-300" aria-hidden="true"></span>
+                </li>
+
+                <!-- 8. ยุคปัจจุบัน (Contemporary PE) -->
+                <li class="relative pb-12">
+                    <div class="relative flex items-start space-x-3">
+                        <div class="relative z-10 flex h-10 w-10 items-center justify-center rounded-full bg-blue-600 ring-8 ring-white">
+                            <!-- Icon: Globe (Lucide) -->
+                            <svg class="h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                        </div>
+                        <div class="min-w-0 flex-1 pt-1.5">
+                            <h3 class="text-xl font-bold text-blue-800">ยุคปัจจุบัน (Contemporary PE)</h3>
+                            <time class="text-sm font-medium text-gray-500">c. 2000s - ปัจจุบัน</time>
+                            <p class="mt-2 text-gray-700">
+                                เศรษฐศาสตร์การเมืองในปัจจุบันขยายขอบเขตไปสู่มิติที่ซับซ้อนขึ้น เพื่อตอบโจทย์ความท้าทายใหม่ของโลก
+                            </p>
+                            <ul class="mt-2 list-disc list-inside text-gray-700 space-y-1">
+                                <li><strong>Behavioral PE:</strong> ศึกษาจิตวิทยา (อคติ) ที่มีผลต่อการตัดสินใจเชิงเศรษฐกิจและการเมือง</li>
+                                <li><strong>Digital PE:</strong> วิเคราะห์อำนาจของ Big Tech, ข้อมูล (Data) ในฐานะทรัพยากรใหม่</li>
+                                <li><strong>Climate PE:</strong> การเมืองว่าด้วยการเปลี่ยนผ่านพลังงาน และการจัดการโลกร้อน</li>
+                            </ul>
+                            <p class="mt-2 text-sm font-semibold text-gray-900">นักคิดสำคัญ: Daniel Kahneman, Shoshana Zuboff</p>
+                        </div>
+                    </div>
+                    <!-- ไม่มีเส้นเชื่อมที่จุดนี้ เพราะเป็นจุดสุดท้าย -->
+                </li>
+
+            </ul>
+        </div>
+        
+        <!-- Footer -->
+        <footer class="text-center text-gray-500 mt-12 pb-6">
+            <p>Timeline by Chuchit Chaithaweep; 2025</p>
+        </footer>
+    </div>
+
+</body>
+</html>
